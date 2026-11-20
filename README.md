@@ -15,7 +15,7 @@ HTML5 · CSS3 (Flexbox/Grid) · JavaScript · Python · Django / DRF · Vue 3 / 
 
 ## Избранные проекты
 
-- 🏛️ [Центр Культуры](https://github.com/Pavelreb/kultcentr) — веб-платформа для учреждений культуры: афиша, новости, фотогалерея, медиатека, личные кабинеты и система ролей. Fullstack: Django 6 + DRF + JWT, Nuxt 4 + Pinia + Tailwind + GSAP
+- 🏛️ [Центр Культуры — живое демо](https://kultcentr-demo.ru/) — веб-платформа для учреждений культуры: афиша, новости, фотогалерея, медиатека, личные кабинеты и система ролей. Fullstack: Django 6 + DRF + JWT, Nuxt 4 + Pinia + Tailwind + GSAP. Работает в проде, код в приватном репозитории
 - 🚰 [Доставка воды «Пеледуйская»](https://github.com/Pavelreb/voda_peleduyskaya) — коммерческий сайт службы доставки питьевой воды: каталог, услуги, заказ
 - ✈️ [Mitravel](https://github.com/Pavelreb/Mitravel) — лендинг о путешествиях: адаптивная вёрстка, слайдеры Swiper, анимации
 
@@ -44,7 +44,7 @@ HTML5 · CSS3 (Flexbox/Grid) · JavaScript · Python · Django / DRF · Vue 3 / 
 
 ## Featured projects
 
-- 🏛️ [Cultural Center Platform](https://github.com/Pavelreb/kultcentr) — full-stack web platform for cultural institutions: events, news, photo gallery, media library, user accounts and roles. Django 6 + DRF + JWT, Nuxt 4 + Pinia + Tailwind + GSAP
+- 🏛️ [Cultural Center Platform — live demo](https://kultcentr-demo.ru/) — full-stack web platform for cultural institutions: events, news, photo gallery, media library, user accounts and roles. Django 6 + DRF + JWT, Nuxt 4 + Pinia + Tailwind + GSAP. Live in production, source code in a private repository
 - 🚰 [Peleduyskaya Water Delivery](https://github.com/Pavelreb/voda_peleduyskaya) — commercial website for a drinking water delivery service: catalog, services, ordering
 - ✈️ [Mitravel](https://github.com/Pavelreb/Mitravel) — travel landing page: responsive layout, Swiper sliders, animations
 
