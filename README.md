@@ -25,7 +25,7 @@ Fullstack-разработчик из Якутии. Делаю сайты и в�
 - 🏛️ [Центр Культуры — живое демо](https://kultcentr-demo.ru/) — веб-платформа для учреждения культуры: афиша, новости, фотогалерея, медиатека, личные кабинеты и система ролей. Fullstack: Django 6 + DRF + JWT, Nuxt 4 + Pinia + Tailwind + GSAP. Работает в проде, код в приватном репозитории
 - 🚰 [Доставка воды «Пеледуйская»](https://github.com/Pavelreb/voda_peleduyskaya) — коммерческий сайт службы доставки питьевой воды: каталог, услуги, заказ
 - ✈️ [Mitravel](https://github.com/Pavelreb/Mitravel) — лендинг о путешествиях: адаптивная вёрстка, слайдеры Swiper, анимации
-- 💻 [pavel-rebrov.ru](https://github.com/Pavelreb/pavel-rebrov.ru) — мой персональный сайт: Astro + React-островки, блог на Content Collections, Express API с SQLite, квиз подбора услуги и админ-панель со статистикой
+- 💻 [pavel-rebrov.ru](https://pavel-rebrov.ru) — мой персональный сайт: PHP 8 + MySQL, блог, квиз подбора услуги с заявками в MAX-бота и на почту, админ-панель со статистикой, Яндекс Метрика. Работает в проде, [код](https://github.com/Pavelreb/pavel-rebrov.ru) (ветка `php`)
 
 ## Контакты
 
@@ -63,7 +63,7 @@ Full-stack developer from Yakutia, Russia. I build turnkey websites and web apps
 - 🏛️ [Cultural Center Platform — live demo](https://kultcentr-demo.ru/) — full-stack web platform for a cultural institution: events, news, photo gallery, media library, user accounts and roles. Django 6 + DRF + JWT, Nuxt 4 + Pinia + Tailwind + GSAP. Live in production, source code in a private repository
 - 🚰 [Peleduyskaya Water Delivery](https://github.com/Pavelreb/voda_peleduyskaya) — commercial website for a drinking water delivery service: catalog, services, ordering
 - ✈️ [Mitravel](https://github.com/Pavelreb/Mitravel) — travel landing page: responsive layout, Swiper sliders, animations
-- 💻 [pavel-rebrov.ru](https://github.com/Pavelreb/pavel-rebrov.ru) — my personal website: Astro + React islands, blog on Content Collections, Express API with SQLite, service-picker quiz and an admin panel with analytics
+- 💻 [pavel-rebrov.ru](https://pavel-rebrov.ru) — my personal website: PHP 8 + MySQL, blog, service-picker quiz with leads delivered to a MAX bot and email, admin panel with analytics, Yandex Metrika. Live in production, [source code](https://github.com/Pavelreb/pavel-rebrov.ru) (`php` branch)
 
 ## Contacts
 
